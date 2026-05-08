@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="sayi-tahmin-oyunu/sayi-tahmin-oyunu.vcxproj" Id="7c3021c6-38b5-4d5a-a924-580d3b371563" />
+</Solution>
